@@ -1,6 +1,4 @@
-temp*
-.local/
-AGENTS.override.md
+.local
 
 /sync/
 /build/
